@@ -1,3 +1,9 @@
+# Nomes
+1. Ryan Gustavo Schillo de Freitas
+2. Ellen 
+3. Ana 
+4. Raquel da silva Ferreira
+
 # Mural de Servicos da Turma
 Projeto didatico para praticar Git, GitHub, branches, commits,
 pull requests, revisao de codigo, build automatico e deploy.
